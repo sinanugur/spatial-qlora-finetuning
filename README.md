@@ -2,7 +2,7 @@
 
 # Fine-tuning Qwen for spatial transcriptomics
 
-I developed [EasyDecon](https://github.com/sinanugur/easydecon) to estimate which cell types contribute RNA to each spot in a tissue section. Could **Qwen2.5-7B-Instruct** explain those scores without mistaking RNA detection for evidence of viable cells?
+[EasyDecon](https://github.com/sinanugur/easydecon) was used to estimate which cell types contributed RNA to each spot in triple-negative breast cancer tissue. Could **Qwen2.5-7B-Instruct** explain those scores without mistaking RNA detection for evidence of viable cells?
 
 ![Three H&E sections with the 13 spots in each selected region outlined in blue or orange](figures/sections.jpg)
 
