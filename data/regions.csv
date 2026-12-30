@@ -1,0 +1,21 @@
+region,sample,split,slide,x,y,target,percent
+R01,TNBC70,train,CN35_E1,26,32,Lymphocyte,67.9
+R02,TNBC70,train,CN35_E1,5,29,Tumor,56.0
+R03,TNBC19,train,CN10_D1,29,7,Vessels,88.5
+R04,TNBC19,train,CN10_D1,17,27,Acellular stroma,76.3
+R05,TNBC52,test,CN26_E2,31,37,Tumor,76.4
+R06,TNBC52,test,CN26_E2,4,18,Necrosis,100.0
+R07,TNBC8,train,CN4_D2,34,22,Stroma cell,40.7
+R08,TNBC8,train,CN4_D2,37,9,Tumor,46.3
+R09,TNBC12,train,CN6_E1,15,41,Fat tissue,100.0
+R10,TNBC12,train,CN6_E1,12,8,Lymphocyte,14.2
+R11,TNBC49,train,CN25_D1,32,26,Necrosis,67.9
+R12,TNBC49,train,CN25_D1,62,46,Tumor,41.5
+R13,TNBC31,train,CN16_C2,10,36,Lymphoid nodule,89.6
+R14,TNBC31,train,CN16_C2,13,43,Lymphocyte,98.8
+R15,TNBC41,train,CN21_C1,39,55,Lymphocyte,67.3
+R16,TNBC41,train,CN21_C1,31,45,Tumor,60.8
+R17,TNBC89,test,CN45_C2,14,52,High TIL stroma,66.0
+R18,TNBC89,test,CN45_C2,28,20,Low TIL stroma,100.0
+R19,TNBC68,validation,CN34_D2,34,8,Tumor,72.9
+R20,TNBC68,validation,CN34_D2,19,43,Stroma cell,45.9

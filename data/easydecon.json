@@ -1,0 +1,23 @@
+{
+  "version": "0.1.8",
+  "marker_sha256": "d622d5905f6db7316184e104cef39fe4fe45f0525c52b36a970569fe2ff3ad7f",
+  "parameters": {
+    "top_n_genes": "auto",
+    "log2fc_min": 0.5,
+    "pval_cutoff": 0.05,
+    "filtering_algorithm": "permutation",
+    "phase1_output_stat": "minus_log10_p",
+    "aggregation_method": "sum",
+    "num_permutations": 1000,
+    "alpha": 0.05,
+    "permutation_gene_pool_fraction": 0.5,
+    "n_subs": 5,
+    "subsample_size": 5000,
+    "method": "ucell",
+    "marker_roles": "shared",
+    "results_column": "easydecon",
+    "return_result_object": true,
+    "verbose": false,
+    "random_state": 10
+  }
+}

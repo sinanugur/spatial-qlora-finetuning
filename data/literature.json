@@ -1,0 +1,51 @@
+{
+  "Wu": {
+    "citation": "Wu et al. (2020)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7527929/",
+    "location": "Human TNBC single-cell analysis, Fig. 2C–E",
+    "finding": "Myofibroblastic cancer-associated fibroblasts (myCAFs) showed collagen and matrix-related transcription including COL1A1, COL1A2, MMP1 and MMP11. FAP and ACTA2 were enriched in sorted myCAF-like fractions.",
+    "limit": "The study resolved cell populations. A mixed spot does not identify the cell expressing a transcript or measure protein activity."
+  },
+  "Vleugel": {
+    "citation": "Vleugel et al. (2005)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15677538/",
+    "location": "Invasive breast cancer immunohistochemistry, Figs. 1–2",
+    "finding": "Perinecrotic HIF-1α staining was associated with CA IX and GLUT-1 protein expression in breast cancers. CA9 and SLC2A1 encode these proteins.",
+    "limit": "Staining near necrosis differs from spot RNA counts within a necrosis annotation. RNA nondetection cannot determine oxygenation."
+  },
+  "Ni": {
+    "citation": "Ni et al. (2022)",
+    "url": "https://www.nature.com/articles/s41467-022-30587-y",
+    "location": "SpotClean, experimental and computational analysis of spatial transcriptomics",
+    "finding": "Spatial RNA measurements can include transcripts from neighbouring positions through spot swapping.",
+    "limit": "This technical alternative has not been measured in the supplied region."
+  },
+  "Breast12": {
+    "citation": "Prabhakaran et al. (2017)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28629479/",
+    "location": "Invasive breast cancer, Methods and Figs. 3–4",
+    "finding": "A high tumour-level twelve-chemokine score was associated with lymphoid aggregates. Tissue staining showed CD20-positive B-cell follicles with CD3-positive T cells largely around them.",
+    "limit": "The published microarray score used principal components. Local section percentiles do not reproduce the published classifier or establish tissue architecture."
+  },
+  "Tfh": {
+    "citation": "Gu-Trantien et al. (2013)",
+    "url": "https://www.jci.org/articles/view/67428",
+    "location": "Primary invasive breast cancer, Results and Figs. 8–10",
+    "finding": "In extensively infiltrated breast tumours, CXCL13-producing follicular helper T cells were observed principally in germinal centres of tertiary lymphoid structures.",
+    "limit": "A CXCL13-positive spot cannot establish the producing cell type or identify a germinal centre."
+  },
+  "Kumar": {
+    "citation": "Kumar et al. (2023)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11443819/",
+    "location": "Adult human breast atlas, Figs. 5 and 6",
+    "finding": "In normal breast, adipocytes expressed ADIPOQ and PLIN1, vascular endothelium expressed PECAM1 and VWF, and a fibroblast population expressed collagen genes.",
+    "limit": "These associations provide normal tissue context. They cannot resolve individual cells, malignancy or abundance in a mixed tumour spot."
+  },
+  "Jin": {
+    "citation": "Jin et al. (2025)",
+    "url": "https://www.nature.com/articles/s41698-025-00880-2",
+    "location": "Human TNBC immune single-cell study, Fig. 2d",
+    "finding": "Two tumour-infiltrating macrophage clusters expressed the complement genes C1QA, C1QB and C1QC.",
+    "limit": "This supports a possible macrophage contribution. Transcripts do not uniquely identify a producing cell, complement activity or a macrophage functional state in a mixed spot."
+  }
+}
